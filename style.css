@@ -1,0 +1,110 @@
+.container img{
+    width:150px;
+    border-radius:1000%;
+}
+ img:hover{
+    transform: scale(1.3);
+    transition: 1s ease-in-out;
+}
+.container h1{
+    text-align: center;
+    font-style: italic;
+    color: rgb(235, 228, 228);
+    box-shadow: 1px 1px 5px 3px rgb(37, 96, 191);
+    margin-left: 50px;
+    margin-right:50%;
+    padding: 30px;
+    background-color: rgb(35, 109, 174);
+    
+     
+    
+}
+.container{
+    display: flex;
+    gap:400px;
+    
+   
+}
+body{
+    background-color: rgb(5, 9, 108);
+    color: white;
+}
+.content{
+    text-align: center;
+    margin-left: 350px;
+    margin-right: 350px;
+   background-color: rgb(2, 32, 73);
+   box-shadow: 1px 1px 5px 3px rgb(37, 96, 191);
+
+}
+.content img{
+    width: 200px;
+    text-align: center;
+    padding: 20px;
+}
+.main{
+    
+    
+    padding:15px    ;
+    
+
+}
+.content h2{
+    font-style: italic;
+    box-shadow: 1px 1px 1px 1px rgb(31, 98, 205);
+    margin-left: 100px;
+    margin-right: 100px;
+    background-color: rgb(35, 109, 174);
+    color: rgb(235, 228, 228);
+    
+}
+.section{
+    display: inline-flex;
+    box-shadow: 1px 1px 5px 3px rgb(52, 99, 174);
+    
+        
+
+}
+
+.dadi .section .main .mainn{
+    display: flex;
+   
+       
+
+}
+.mainn{
+    
+    margin-left:350px;
+}
+    
+
+.mainn h3{
+    text-align: center;
+}
+.korokokok ul li a{
+    text-decoration: none;
+    color: white;
+
+
+}
+.korokokok{
+    
+    margin-left:350px;
+}
+.korokokok h3{
+    text-align:center;
+}
+footer{
+    padding: 20px;
+}
+h2:hover{
+    transform: scale(1.3);
+    transition: 1s ease-in-out;
+    color: cyan;
+}
+
+h1:hover{
+    transform: scale(1.3);
+    transition: 1s ease-in-out;
+    color: cyan;
+}
